@@ -1,138 +1,184 @@
-# Team Task Manager
+# 🚀 Team Task Manager
 
-A simple, interview-ready MERN stack application for team projects, task assignment, dashboard metrics, and JWT authentication.
+A full-stack Team Task Management web application where users can create tasks, manage progress, and collaborate efficiently.
 
-## Folder Structure
+---
 
-```txt
-team-task-manager/
-  client/
-    src/
-      api/
-      components/
-      context/
-      App.jsx
-      main.jsx
-      styles.css
-    .env.example
-    index.html
-    package.json
-    vite.config.js
-  server/
-    config/
-    middleware/
-    models/
-    routes/
-    .env.example
-    package.json
-    server.js
-  README.md
+## 🌐 Live Application
+
+* **Frontend (Vercel):**
+  https://team-task-manager-seven-delta.vercel.app/
+
+* **Backend (Railway):**
+  https://team-task-manager-production-a9e6.up.railway.app/
+
+* **GitHub Repository:**
+  https://github.com/AnshRathi/team-task-manager
+
+---
+
+## 📌 Features
+
+### 🔐 Authentication
+
+* User Signup (Name, Email, Password)
+* Secure Login using JWT
+* Session stored in localStorage
+
+### 📁 Project & Task Management
+
+* Create and manage tasks
+* Assign tasks
+* Track progress
+
+### 📊 Dashboard
+
+* View total tasks
+* Tasks by status:
+
+  * To Do
+  * In Progress
+  * Done
+
+### 🔄 Task Updates
+
+* Update task status in real-time
+* Organized UI for better usability
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* React (Vite)
+* Axios
+* CSS
+
+### Backend
+
+* Node.js
+* Express.js
+
+### Database
+
+* MongoDB (Atlas)
+
+### Deployment
+
+* Backend: Railway
+* Frontend: Vercel
+
+---
+
+## ⚙️ Environment Variables
+
+### Backend (`server/.env`)
+
 ```
-
-## Features
-
-- Signup and login with JWT authentication
-- Password hashing with bcrypt
-- Protected Express routes
-- Create projects with the creator as Admin
-- Add and remove project members by email
-- Admin task creation and assignment
-- Member access limited to assigned tasks
-- Task status updates: `todo`, `in-progress`, `done`
-- Dashboard metrics for total tasks, task status, tasks per user, and overdue tasks
-
-## Backend API
-
-Base URL: `http://localhost:5000/api`
-
-### Auth
-
-- `POST /auth/signup`
-- `POST /auth/login`
-- `GET /auth/me`
-
-### Projects
-
-- `GET /projects`
-- `POST /projects`
-- `GET /projects/:id`
-- `POST /projects/:id/members`
-- `DELETE /projects/:id/members/:userId`
-- `DELETE /projects/:id`
-
-### Tasks
-
-- `POST /tasks`
-- `PATCH /tasks/:id/status`
-- `DELETE /tasks/:id`
-
-### Dashboard
-
-- `GET /dashboard/:projectId`
-
-## Environment Variables
-
-Create `server/.env`:
-
-```env
 PORT=5000
-MONGO_URI=mongodb+srv://username:password@cluster.mongodb.net/team-task-manager
-JWT_SECRET=replace_with_a_long_random_secret
-CLIENT_URL=https://team-task-manager-production-a9e6.up.railway.app/
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+CLIENT_URL=http://localhost:5173
 ```
 
-Create `client/.env`:
+### Frontend (`client/.env`)
 
-```env
-VITE_API_URL=https://team-task-manager-production-a9e6.up.railway.app/
+```
+VITE_API_URL=http://localhost:5000/api
 ```
 
-## Local Setup
+---
 
-### Server
+## 🧪 Local Setup
 
-```bash
+### 1️⃣ Clone the repository
+
+```
+git clone https://github.com/AnshRathi/team-task-manager.git
+cd team-task-manager
+```
+
+---
+
+### 2️⃣ Setup Backend
+
+```
 cd server
 npm install
 npm run dev
 ```
 
-### Client
+---
 
-```bash
+### 3️⃣ Setup Frontend
+
+```
 cd client
 npm install
 npm run dev
 ```
 
-Open `http://localhost:5173`.
+---
 
-## Deployment
+## 📡 API Base URL
 
-### Backend on Railway
+```
+https://team-task-manager-production-a9e6.up.railway.app/api
+```
 
-1. Push the project to GitHub.
-2. Create a new Railway project from the GitHub repository.
-3. Set the service root directory to `server`.
-4. Add environment variables:
-   - `MONGO_URI`
-   - `JWT_SECRET`
-   - `CLIENT_URL` with your Vercel frontend URL
-5. Railway should run `npm install` and `npm start`.
-6. Copy the deployed backend URL.
+---
 
-### Frontend on Vercel
+## 📁 Folder Structure
 
-1. Import the GitHub repository into Vercel.
-2. Set the root directory to `client`.
-3. Add:
-   - `VITE_API_URL=https://your-railway-backend-url/api`
-4. Build command: `npm run build`
-5. Output directory: `dist`
-6. Deploy.
+```
+team-task-manager/
+│
+├── client/        # Frontend (React)
+├── server/        # Backend (Node + Express)
+├── README.md
+```
 
-## Notes
+---
 
-- Admins can manage members and assign tasks.
-- Members can view and update only tasks assigned to them.
-- When a member is removed from a project, their existing tasks are reassigned to the project admin.
+## 🎥 Demo Video
+
+👉 (Add your demo video link here)
+
+---
+
+## ✅ Deployment Details
+
+* Backend deployed using **Railway**
+* Frontend deployed using **Vercel**
+* Environment variables configured properly
+* Full-stack connection working successfully
+
+---
+
+## ⚠️ Notes
+
+* Make sure MongoDB URI is valid for production
+* CORS is configured using CLIENT_URL
+* JWT used for authentication
+
+---
+
+## 👨‍💻 Author
+
+**Ansh Rathi**
+
+---
+
+## ⭐ Conclusion
+
+This project demonstrates:
+
+* Full-stack development
+* REST API design
+* Authentication using JWT
+* Deployment on cloud platforms
+
+---
+
+🎯 *Thank you for reviewing this project!*
