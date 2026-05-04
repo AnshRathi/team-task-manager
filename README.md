@@ -78,13 +78,13 @@ Create `server/.env`:
 PORT=5000
 MONGO_URI=mongodb+srv://username:password@cluster.mongodb.net/team-task-manager
 JWT_SECRET=replace_with_a_long_random_secret
-CLIENT_URL=http://localhost:5173
+CLIENT_URL=https://team-task-manager-production-a9e6.up.railway.app/
 ```
 
 Create `client/.env`:
 
 ```env
-VITE_API_URL=http://localhost:5000/api
+VITE_API_URL=https://team-task-manager-production-a9e6.up.railway.app/
 ```
 
 ## Local Setup
