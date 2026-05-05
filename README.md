@@ -143,7 +143,7 @@ team-task-manager/
 
 ## 🎥 Demo Video
 
-👉 (Add your demo video link here)
+👉 [(Demo video link:)](https://www.loom.com/share/959e8e6c80194e47a0c11ada844dad76)
 
 ---
 
